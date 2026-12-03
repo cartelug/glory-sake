@@ -1,6 +1,6 @@
 // Content and pure helpers for the community, spin, marketplace, library and new practice activities.
 // Nothing in this module represents money. Sample amounts are virtual and device-local.
-import {dayKey} from './progress.js?v=20261116';
+import {dayKey} from './progress.js?v=20261203';
 
 export const SPIN_SEGMENTS=[10,25,15,40,20,60,30,50];
 export const SPIN_SAMPLE_RATE=10; // virtual UGX per practice point, demo only

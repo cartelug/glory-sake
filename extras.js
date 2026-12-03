@@ -1,7 +1,7 @@
 // Community lounge, free spin, marketplace, content library and four practice activities.
 // Everything here is practice: points have no cash value and sample credits are virtual and device-local.
-import {dayKey} from './progress.js?v=20261116';
-import {SPIN_SEGMENTS,SPIN_SAMPLE_RATE,CHAT_DAILY_REWARDED,CHAT_SAMPLE_REWARD,FIXTAP,sponsors,sponsorQuestion,melodies,clips,clipQuiz,chatSeed,marketCategories,sampleListings,libraryCategories,articles,checkChatMessage,chatRewardsToday,spinUsedToday,spinResult,msUntilNextDay,fixTapPassed,addSpinEvent,filterListings,validateListing,activityBreakdown} from './extras-data.js?v=20261116';
+import {dayKey} from './progress.js?v=20261203';
+import {SPIN_SEGMENTS,SPIN_SAMPLE_RATE,CHAT_DAILY_REWARDED,CHAT_SAMPLE_REWARD,FIXTAP,sponsors,sponsorQuestion,melodies,clips,clipQuiz,chatSeed,marketCategories,sampleListings,libraryCategories,articles,checkChatMessage,chatRewardsToday,spinUsedToday,spinResult,msUntilNextDay,fixTapPassed,addSpinEvent,filterListings,validateListing,activityBreakdown} from './extras-data.js?v=20261203';
 
 export const extraRoutes=['chat','spin','marketplace','library'];
 export const extraNav=[['chat','message','Chat lounge'],['spin','gift','Free spin'],['marketplace','target','Marketplace'],['library','book','Content library']];

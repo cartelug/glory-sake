@@ -2,6 +2,10 @@
 
 A complete responsive public website and interactive member experience built from the owner's November 2026 masterplan. Original star-and-bird mark and embedded Brighter Sans / Sky Text fonts are preserved. Custom generated hero and community images are optimized and included locally; no external image or font requests are needed.
 
+## New page structure — 3 December 2026
+
+The public site, sign-in pages and member area now follow the reference wireframe the owner chose: a header with section links, a hero card, a stats strip, three steps, six features, a trust band, an FAQ, a closing card and a compact footer. Sign-in pages use a split layout. The member area has a grouped sidebar, a balance top bar and an earnings dashboard. The Dusk design, fonts and mark are unchanged. See [the wireframe release notes](docs/WIREFRAME-RELEASE.md).
+
 ## Bolvah parity — 16 November 2026 (final preview)
 
 All Bolvah modules that can run safely are now in the product:

@@ -1,7 +1,7 @@
-import {icon} from './icons.js?v=20261116';
-import {tasks,faqs} from './data.js?v=20261116';
-import {art,taskArt,backdrop,badgeArt,levelRoad,badgeShelf,progressPanel,goalsPanel,profileCompletion} from './experience.js?v=20261116';
-import {BADGES} from './progress.js?v=20261116';
+import {icon} from './icons.js?v=20261203';
+import {tasks,faqs} from './data.js?v=20261203';
+import {art,taskArt,backdrop,badgeArt,levelRoad,badgeShelf,progressPanel,goalsPanel,profileCompletion} from './experience.js?v=20261203';
+import {BADGES} from './progress.js?v=20261203';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=v=>'UGX '+Number(v).toLocaleString('en-UG');
 export const taskPoints=t=>['survey','proof','app-review'].includes(t.type)?40:60;
